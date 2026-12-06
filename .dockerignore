@@ -1,0 +1,16 @@
+.git/
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.hypothesis/
+tests/
+frontend/
+benchmarks/
+docs/
+AI_AUDIT.md
